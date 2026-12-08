@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1120" viewBox="0 0 760 1120" role="img" aria-labelledby="title desc">
+  <title id="title">Irfan Ali and Ashiq Ali wedding invitation</title>
+  <desc id="desc">An ivory invitation with botanical corners, a fine gold frame, and the wedding details.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#f3ead4"/></linearGradient>
+    <linearGradient id="gold"><stop stop-color="#9c7130"/><stop offset=".48" stop-color="#e4c47a"/><stop offset="1" stop-color="#92702f"/></linearGradient>
+    <g id="sprig" fill="none" stroke="#526a35" stroke-width="3" stroke-linecap="round">
+      <path d="M4 142C45 105 53 62 70 10M29 117C12 99 10 84 11 75c17 3 28 15 31 29m1-24c-1-20 8-34 16-41 10 17 10 34 3 48M17 81C5 62 7 47 12 38c15 10 23 23 22 38M49 48c-1-18 7-31 16-38 10 14 10 28 3 41"/>
+      <g fill="#789052" stroke="none"><ellipse cx="20" cy="99" rx="8" ry="17" transform="rotate(-42 20 99)"/><ellipse cx="56" cy="61" rx="8" ry="17" transform="rotate(27 56 61)"/><ellipse cx="20" cy="55" rx="8" ry="16" transform="rotate(-35 20 55)"/><ellipse cx="62" cy="20" rx="7" ry="15" transform="rotate(29 62 20)"/></g>
+      <g fill="#fffaf0" stroke="#c59c4f" stroke-width="1.5"><circle cx="70" cy="95" r="10"/><circle cx="70" cy="95" r="3" fill="#c59c4f"/><circle cx="4" cy="128" r="7"/><circle cx="4" cy="128" r="2" fill="#c59c4f"/></g>
+    </g>
+    <g id="diamond"><path d="M0-12 5-5 12 0 5 5 0 12-5 5-12 0-5-5z" fill="none" stroke="url(#gold)" stroke-width="2"/><circle r="2" fill="#b58d45"/></g>
+  </defs>
+  <rect width="760" height="1120" fill="url(#paper)"/>
+  <rect x="27" y="27" width="706" height="1066" rx="155" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <rect x="38" y="38" width="684" height="1044" rx="145" fill="none" stroke="#8a9b69" stroke-width="1.5"/>
+  <use href="#sprig" x="24" y="14"/><use href="#sprig" x="650" y="14" transform="translate(1360 0) scale(-1 1)"/>
+  <use href="#sprig" x="24" y="920" transform="translate(0 1880) scale(1 -1)"/><use href="#sprig" x="650" y="920" transform="translate(1360 1880) scale(-1 -1)"/>
+  <text x="380" y="158" text-anchor="middle" fill="#18391f" font-size="51" font-family="serif">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</text>
+  <path d="M150 190h460" stroke="url(#gold)" stroke-width="2"/><use href="#diamond" x="380" y="190"/>
+  <text x="380" y="238" text-anchor="middle" fill="#403c32" font-size="24" font-style="italic" font-family="Georgia,serif">With the blessings of our families,</text>
+  <text x="380" y="270" text-anchor="middle" fill="#403c32" font-size="24" font-style="italic" font-family="Georgia,serif">we cordially request the honour of your presence</text>
+  <text x="380" y="302" text-anchor="middle" fill="#403c32" font-size="24" font-style="italic" font-family="Georgia,serif">at the wedding ceremony of</text>
+  <text x="380" y="382" text-anchor="middle" fill="#18391f" font-size="57" font-style="italic" font-family="cursive">Mr. Irfan Ali</text>
+  <text x="380" y="423" text-anchor="middle" fill="#272a22" font-size="26" font-family="Georgia,serif">Son of Muhammad Ramzan</text>
+  <text x="380" y="477" text-anchor="middle" fill="#b38b3b" font-size="37" font-style="italic" font-family="cursive">With</text>
+  <text x="380" y="520" text-anchor="middle" fill="#39362f" font-size="25" font-style="italic" font-family="Georgia,serif">Daughter of</text>
+  <text x="380" y="590" text-anchor="middle" fill="#18391f" font-size="56" font-style="italic" font-family="cursive">Mr. Ashiq Ali</text>
+  <path d="M120 624h520" stroke="url(#gold)" stroke-width="2"/><use href="#diamond" x="380" y="624"/>
+  <text x="380" y="681" text-anchor="middle" fill="#252820" font-size="28" font-family="Georgia,serif">Wednesday, 23 December 2026</text>
+  <text x="380" y="723" text-anchor="middle" fill="#252820" font-size="26" font-family="Georgia,serif">7:00 PM to 10:00 PM</text>
+  <path d="M140 752h480" stroke="url(#gold)" stroke-width="1.5"/>
+  <text x="380" y="802" text-anchor="middle" fill="#18391f" font-size="27" font-family="Georgia,serif">Aanchal Lawn 1-B</text>
+  <text x="380" y="840" text-anchor="middle" fill="#18391f" font-size="23" font-family="Georgia,serif">Baba Morr, North Karachi</text>
+  <rect x="157" y="878" width="446" height="2" fill="url(#gold)"/>
+  <text x="380" y="924" text-anchor="middle" fill="#ad853b" font-size="25" font-style="italic" font-family="cursive">We look forward to celebrating</text>
+  <text x="380" y="958" text-anchor="middle" fill="#ad853b" font-size="25" font-style="italic" font-family="cursive">this special day with you</text>
+  <text x="380" y="1014" text-anchor="middle" fill="#35442b" font-size="19" font-family="Georgia,serif">With love, Irfan &amp; Ashiq's families</text>
+</svg>
