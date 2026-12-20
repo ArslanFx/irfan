@@ -27,9 +27,9 @@ h1 strong{color:transparent;-webkit-text-stroke:1px var(--silver);font-weight:70
 .bike-stage{height:590px;position:relative;display:grid;place-items:center;align-self:end}
 .stage-ring{position:absolute;border:1px solid rgba(255,255,255,.08);border-radius:50%}.ring-one{width:560px;height:560px}.ring-two{width:410px;height:410px;border-color:rgba(226,27,37,.12)}
 .bike-year{position:absolute;margin:0;font:800 170px/.8 var(--display);color:rgba(255,255,255,.025);letter-spacing:10px;transform:rotate(-90deg);right:-130px}
-.bike-frame{width:760px;height:480px;position:absolute;right:-120px;top:80px;overflow:hidden;clip-path:polygon(10% 0,100% 0,100% 100%,0 100%);filter:contrast(1.08)saturate(1.08);mask-image:linear-gradient(90deg,transparent 0%,#000 16%,#000 100%)}
-.bike-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050505 0,transparent 20%,transparent 68%,rgba(226,27,37,.12));mix-blend-mode:multiply;pointer-events:none}
-.bike-frame img{width:100%;height:100%;object-fit:contain;object-position:center;transform:scale(1.12);filter:saturate(1.18)contrast(1.08);animation:bikeroll 1.2s cubic-bezier(.2,.8,.2,1) both,bikefloat 4s 1.2s ease-in-out infinite}
+.bike-frame{width:760px;height:480px;position:absolute;right:-120px;top:80px;overflow:hidden;border-radius:8px;filter:contrast(1.08)saturate(1.08)}
+.bike-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#050505 0,transparent 22%,transparent 72%,rgba(226,27,37,.10));pointer-events:none}
+.bike-frame img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transform:scale(1.08);filter:saturate(1.18)contrast(1.08);animation:bikeroll 1.2s cubic-bezier(.2,.8,.2,1) both,bikefloat 4s 1.2s ease-in-out infinite}
 .bike-caption{position:absolute;right:15px;bottom:40px;text-align:right;z-index:3;text-transform:uppercase}.bike-caption span{display:block;color:var(--muted);font:500 11px var(--display);letter-spacing:8px}.bike-caption strong{font:700 44px var(--display);letter-spacing:3px}
 .countdown-section{background:#ededed;color:#090909;padding:32px 0 38px;overflow:hidden}
 .countdown-section .container{display:grid;grid-template-columns:150px 1fr;align-items:center}
@@ -60,13 +60,18 @@ footer{border-top:1px solid var(--line)}footer .container{height:110px;display:f
 @keyframes bikefloat{0%,100%{transform:translateY(0) scale(1.12)}50%{transform:translateY(-8px) scale(1.12)}}
 @media(max-width:900px){
   .hero{min-height:820px}.hero-grid{grid-template-columns:1fr;min-height:728px;align-items:start}.hero-copy{padding-top:70px}h1{font-size:clamp(72px,15vw,116px)}
-  .bike-stage{position:absolute;width:70%;height:500px;right:-5%;bottom:0;opacity:.78}.bike-frame{width:620px;right:-180px}.details-grid{grid-template-columns:1fr}.location-shell{grid-template-columns:1fr}.map-preview{min-height:380px}
+  .bike-stage{position:absolute;width:82%;height:500px;right:-12%;bottom:0;opacity:.86}.bike-frame{width:min(620px,80vw);height:420px;right:-12%;top:55px}.details-grid{grid-template-columns:1fr}.location-shell{grid-template-columns:1fr}.map-preview{min-height:380px}
 }
 @media(max-width:600px){
-  .container{width:min(100% - 28px,1120px)}.nav{height:72px}.nav-link{font-size:8px}.hero{min-height:720px}.hero-grid{min-height:648px}.hero-copy{padding-top:58px}
-  h1{font-size:74px;letter-spacing:-2px}.subtitle{font-size:13px;letter-spacing:3px}.scroll-cue{margin-top:32px}.bike-stage{width:100%;height:390px;right:-26%;bottom:0;opacity:.62}.bike-frame{width:520px;height:330px;right:-120px;top:20px}.bike-caption{display:none}.ring-one{width:400px;height:400px}.ring-two{width:290px;height:290px}
-  .countdown-section{padding:28px 0}.countdown-section .container{grid-template-columns:1fr;gap:20px}.countdown-section .section-kicker{writing-mode:initial;transform:none}.countdown{gap:4px}.time-unit strong{font-size:48px}.countdown>b{font-size:30px}.time-unit span{font-size:7px;letter-spacing:1px}
-  .section{padding:72px 0}.event-card{padding:26px 22px;min-height:440px}.event-date{gap:14px;padding:42px 0 36px}.event-date>strong{font-size:118px}.event-date div span:first-child{font-size:25px;letter-spacing:3px}.event-meta{grid-template-columns:1fr 1fr}.event-meta span{font-size:15px}
-  .message-card{padding:48px 28px;min-height:500px}.message-card h2{font-size:58px}.location-copy{padding:42px 28px}.location-copy h2{font-size:58px}.map-preview{min-height:320px}footer .container{height:90px}footer p:last-child{display:none}
+  .container{width:min(100% - 28px,1120px)}
+  .nav{height:72px}.nav-link{font-size:8px}
+  .hero{min-height:760px}.hero-grid{min-height:688px}.hero-copy{padding-top:46px}
+  h1{font-size:68px;line-height:.78;letter-spacing:-2px}.subtitle{font-size:12px;letter-spacing:2px}.eyebrow{font-size:8px;letter-spacing:3px}.scroll-cue{margin-top:24px}
+  .bike-stage{width:112%;height:390px;right:-18%;bottom:8px;opacity:.9;z-index:1}.bike-frame{width:min(520px,118vw);height:300px;right:-15%;top:50px;border-radius:8px}.bike-frame img{object-position:center}.bike-caption{display:none}.bike-year{right:-40px;font-size:120px}.ring-one{width:360px;height:360px}.ring-two{width:260px;height:260px}
+  .countdown-section{padding:24px 0}.countdown-section .container{grid-template-columns:1fr;gap:14px}.countdown-section .section-kicker{writing-mode:initial;transform:none}.countdown{gap:2px}.time-unit strong{font-size:42px}.countdown>b{font-size:26px}.time-unit span{font-size:7px;letter-spacing:1px}
+  .section{padding:64px 0}.details-grid{gap:16px}.event-card{padding:24px 20px;min-height:430px}.event-date{gap:12px;padding:38px 0 32px}.event-date>strong{font-size:108px}.event-date div span:first-child{font-size:23px;letter-spacing:2px}.event-meta{grid-template-columns:1fr 1fr}.event-meta span{font-size:14px}
+  .message-card{padding:44px 24px;min-height:480px}.message-card h2{font-size:52px}.message-card>p:not(.section-kicker){font-size:12px}.rsvp-button{height:58px}
+  .location-shell{min-height:0}.location-copy{padding:38px 24px}.location-copy h2{font-size:54px}.map-preview{min-height:300px}.map-preview>span{right:12px;bottom:12px}
+  footer .container{height:82px}footer p:last-child{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
